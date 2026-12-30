@@ -9,15 +9,15 @@ Belgrade, Serbia - Resume: [CV.pdf](https://kucjlblujlumoh.github.io/CV/cv.pdf) 
 ## What I Work On
 
 **Game development (Unity / C#)**
-- **The Dark Lands** at Cybermoon Games: modular runtime spell constructor, unit component system (buffs, elemental effects, damage), Lua scripting via MoonSharp for designers, Save/Load, profiling an FPS drop from 200+ to 10 back to 120+.
-- **Parts Under Fire & Queue for Takeoff**: online co-op games on Photon PUN2 with proximity voice chat, FSM + NavMesh NPCs, custom URP shaders.
-- **[Tactical Drone Commander](https://github.com/kucJlbluJluMoH/TacticalDroneCommander)**: tower defense / RTS hybrid with a layered architecture on VContainer, EventBus, FSM, pooling, UniTask.
+- **The Dark Lands** at Cybermoon Games. I worked on a modular runtime spell constructor, a unit component system (buffs, elemental effects, damage), Lua scripting via MoonSharp for designers and Save/Load. I also profiled an FPS drop from 200+ to 10 and brought it back to 120+.
+- **Parts Under Fire & Queue for Takeoff** are online co-op games on Photon PUN2 with proximity voice chat, FSM + NavMesh NPCs, custom URP shaders.
+- **[Tactical Drone Commander](https://github.com/kucJlbluJluMoH/TacticalDroneCommander)** is a tower defense / RTS hybrid with a layered architecture on VContainer, EventBus, FSM, pooling, UniTask.
 
 **Python & backend**
-- **Barbershop booking website**: FastAPI + React, JWT admin panel, Telegram notifications, nginx. 5,000+ unique visitors per month.
-- **Telegram moderation bot** (aiogram) for a 2,000+ member community: rule-based spam scoring plus Gemini API classification, runs 24/7 under systemd.
-- **SingiHub**: Flask exam-prep site for Singidunum University students, managed through a Telegram admin bot. Peaks at ~4,000 visitors before exam sessions.
-- **Limogram**: serverless covert messenger for Windows with a custom transport protocol, pywebview UI, steganography tools and its own auto-updater.
+- **Barbershop booking website** built with FastAPI and React, with a JWT admin panel, Telegram notifications and nginx. 5,000+ unique visitors per month.
+- **Telegram moderation bot** (aiogram) for a 2,000+ member community. It combines rule-based spam scoring with Gemini API classification and runs 24/7 under systemd.
+- **SingiHub** is a Flask exam-prep site for Singidunum University students, managed through a Telegram admin bot. Peaks at ~4,000 visitors before exam sessions.
+- **Limogram** is a serverless covert messenger for Windows and Linux with client-side encryption, steganography and a custom transport protocol. Several accounts can work together as a distributed network, and each client can also run on its own.
 
 ## Tech Stack
 
