@@ -14,9 +14,9 @@ Belgrade, Serbia - Resume: [CV.pdf](https://kucjlblujlumoh.github.io/CV/cv.pdf) 
 - **[Tactical Drone Commander](https://github.com/kucJlbluJluMoH/TacticalDroneCommander)** is a tower defense / RTS hybrid with a layered architecture on VContainer, EventBus, FSM, pooling, UniTask.
 
 **Python & backend**
-- **Barbershop booking website** built with FastAPI and React, with a JWT admin panel, Telegram notifications and nginx. 5,000+ unique visitors per month.
-- **Telegram moderation bot** (aiogram) for a 2,000+ member community. It combines rule-based spam scoring with Gemini API classification and runs 24/7 under systemd.
-- **SingiHub** is a Flask exam-prep site for Singidunum University students, managed through a Telegram admin bot. Peaks at ~4,000 visitors before exam sessions.
+- **Barbershop booking website** built with FastAPI and React, with a JWT admin panel, Telegram notifications and nginx. 500+ users per month.
+- **Telegram moderation bot** (aiogram) for a community of 3,000+ members. It filters profanity, uses Gemini API to classify rule violations and pins useful posts in each topic, for example when someone is looking for company. It has already stopped 50+ attacks with spam and banned content.
+- **SingiHub** is a Flask exam-prep site for Singidunum University students, managed through a Telegram admin bot. Students use it to prepare for exam sessions.
 - **Limogram** is a serverless covert messenger for Windows and Linux with client-side encryption, steganography and a custom transport protocol. Several accounts can work together as a distributed network, and each client can also run on its own.
 
 ## Tech Stack
